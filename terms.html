@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of Service</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
+<h1>Terms of Service</h1><p class="muted">Last updated: <span id="date"></span></p>
+<p>These terms apply to the Android apps (<b class="apps">our apps</b>) made by <b class="dev">the developer</b> ("we", "us"). By downloading or playing our apps you agree to these terms. If you do not agree, please uninstall the app.</p>
+<h2>Using our apps</h2>
+<p>Our apps are free games for personal, non-commercial entertainment. We give you a limited, non-exclusive, non-transferable licence to install and play them on your own devices. You may not copy, modify, reverse engineer, resell or distribute our apps, or use cheats, bots or tools that interfere with the games or their ads.</p>
+<h2>Ads</h2>
+<p>Our apps show ads from Google AdMob. Some ads are optional, for example watching an ad to earn bonus rewards. Ads come from third-party advertisers, and we are not responsible for their content or for sites they link to. How ad data is handled is explained in our <a href="privacy.html">Privacy Policy</a>.</p>
+<h2>Virtual coins and items</h2>
+<p>Coins, gems, stars, skins and other in-game items are virtual. They have no cash value, cannot be exchanged for money and cannot be transferred to another person. We may change, rebalance or remove in-game items and rewards at any time.</p>
+<h2>Your progress</h2>
+<p>Game progress is stored only on your device. If you uninstall an app, clear its data or lose your device, your progress may be lost and we cannot restore it.</p>
+<h2>Ownership</h2>
+<p>The apps, including their artwork, sounds, text and code, belong to us or our licensors and are protected by copyright and other laws. These terms do not give you any ownership rights in them.</p>
+<h2>No warranty</h2>
+<p>Our apps are provided "as is" and "as available". We do not promise that they will always work, be free of errors or be available on every device.</p>
+<h2>Limitation of liability</h2>
+<p>To the maximum extent permitted by law, we are not liable for indirect or consequential losses, or for loss of game progress, arising from your use of our apps. Nothing in these terms limits any consumer rights that cannot be excluded by law.</p>
+<h2>Ending use</h2>
+<p>You may stop using our apps at any time by uninstalling them. We may suspend or stop an app, or restrict access for anyone who breaks these terms.</p>
+<h2>Changes</h2><p>We may update these terms. Changes are posted on this page, and continuing to use our apps means you accept the updated terms.</p>
+<h2>Contact</h2><p>Email: <a class="mail" href="#">email</a></p>
+<p><a href="index.html">Back</a></p></div>
+<script>
+document.getElementById('date').textContent=new Date(document.lastModified).toISOString().slice(0,10);
+fetch('site.json').then(r=>r.json()).then(s=>{document.querySelectorAll('.dev').forEach(e=>e.textContent=s.developerName);
+document.querySelectorAll('.apps').forEach(e=>e.textContent=s.apps.map(a=>a.name).join(', '));
+document.querySelectorAll('.mail').forEach(e=>{e.textContent=s.email;e.href='mailto:'+s.email})});
+</script></body></html>
